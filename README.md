@@ -87,15 +87,15 @@
 
 <p align="left">
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/pavan-pothula-19317b333/">
 <img src="https://img.shields.io/badge/LinkedIn-Pavan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="YOUR_PORTFOLIO">
+<a href="https://my-portfolio-orcin-eta-86.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-6E40C9?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:pothulapavan015@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
