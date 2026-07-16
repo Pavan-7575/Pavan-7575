@@ -10,9 +10,9 @@
 
 # 👋 Hi, I'm Pavan
 
-### 🚀 Full Stack Developer | B.Tech CSE @ NIT Durgapur
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Building+Scalable+Web+Applications;React+%7C+Node.js+%7C+Express.js;PostgreSQL+%7C+Docker+%7C+Kubernetes;Always+Learning+and+Building!" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Building+Scalable+Web+Applications;React+%7C+Node.js+%7C+Express.js;PostgreSQL;Always+Learning+and+Building!" />
 
 </div>
 
