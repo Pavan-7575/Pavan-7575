@@ -9,9 +9,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cba6f7?style=for-the-badge&logo=linkedin&logoColor=1e1e2e)](https://www.linkedin.com/in/pavan-pothula-19317b333/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-89b4fa?style=for-the-badge&logo=vercel&logoColor=1e1e2e)](https://my-portfolio-orcin-eta-86.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-f38ba8?style=for-the-badge&logo=gmail&logoColor=1e1e2e)](mailto:pnp9933@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-fab387?style=for-the-badge&logo=leetcode&logoColor=1e1e2e)](https://leetcode.com/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-a6e3a1?style=for-the-badge&logo=codechef&logoColor=1e1e2e)](https://www.codechef.com/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-89dceb?style=for-the-badge&logo=codeforces&logoColor=1e1e2e)](https://codeforces.com/)
 
 </div>
 
@@ -19,7 +16,7 @@
 
 ### 🚀 About Me
 * 🎓 B.Tech in **Computer Science & Engineering** at **NIT Durgapur**.
-* 🤖 **AI Engineer** building end-to-end AI systems with **RAG**, **Graph RAG**, **Hybrid Search**, and **Agentic Workflows**.
+* 🤖 **AI Engineer** building end-to-end AI systems with **RAG**, **LangChain**, and **Agentic Workflows**.
 * 💻 Building scalable full-stack web applications and containerized services with **React.js**, **Node.js**, **Python**, **PostgreSQL**, and **Docker**.
 
 ---
@@ -28,11 +25,8 @@
 
 **AI & Machine Learning**  
 ![RAG](https://img.shields.io/badge/RAG-cba6f7?style=flat-square)
-![Graph RAG](https://img.shields.io/badge/Graph_RAG-b4befe?style=flat-square)
-![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-89b4fa?style=flat-square)
-![Vector Embeddings](https://img.shields.io/badge/Vector_Embeddings-74c7ec?style=flat-square)
-![BM25](https://img.shields.io/badge/BM25-94e2d5?style=flat-square)
-![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-a6e3a1?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-b4befe?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-a6e3a1?style=flat-square)
 
 **Languages**  
 ![C++](https://img.shields.io/badge/C++-89b4fa?style=flat-square&logo=c%2B%2B&logoColor=1e1e2e)
@@ -45,26 +39,12 @@
 ![React.js](https://img.shields.io/badge/React.js-74c7ec?style=flat-square&logo=react&logoColor=1e1e2e)
 ![Node.js](https://img.shields.io/badge/Node.js-a6e3a1?style=flat-square&logo=node.js&logoColor=1e1e2e)
 ![Express.js](https://img.shields.io/badge/Express.js-cdd6f4?style=flat-square&logo=express&logoColor=1e1e2e)
-![HTML5](https://img.shields.io/badge/HTML5-fab387?style=flat-square&logo=html5&logoColor=1e1e2e)
-![CSS3](https://img.shields.io/badge/CSS3-89b4fa?style=flat-square&logo=css3&logoColor=1e1e2e)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-cba6f7?style=flat-square&logo=bootstrap&logoColor=1e1e2e)
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-74c7ec?style=flat-square&logo=postgresql&logoColor=1e1e2e)
-
-**DevOps & Tools**  
+**Tools**  
 ![Docker](https://img.shields.io/badge/Docker-89b4fa?style=flat-square&logo=docker&logoColor=1e1e2e)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-74c7ec?style=flat-square&logo=docker&logoColor=1e1e2e)
 ![Nginx](https://img.shields.io/badge/Nginx-a6e3a1?style=flat-square&logo=nginx&logoColor=1e1e2e)
-![Git](https://img.shields.io/badge/Git-f38ba8?style=flat-square&logo=git&logoColor=1e1e2e)
-![GitHub](https://img.shields.io/badge/GitHub-cdd6f4?style=flat-square&logo=github&logoColor=1e1e2e)
-![Linux](https://img.shields.io/badge/Linux-f9e2af?style=flat-square&logo=linux&logoColor=1e1e2e)
-![Windows](https://img.shields.io/badge/Windows-89dceb?style=flat-square&logo=windows&logoColor=1e1e2e)
 
-**CS Fundamentals**  
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-cba6f7?style=flat-square)
-![DBMS](https://img.shields.io/badge/DBMS-fab387?style=flat-square)
-![Problem Solving](https://img.shields.io/badge/Problem_Solving-a6e3a1?style=flat-square)
 
 ---
 
@@ -81,7 +61,7 @@
 - Built a multilingual RAG platform for Ayurvedic IP protection and commercialization.
 - Combined dense vector search, BM25, and Graph RAG for prior-art and clause-level citations.
 
-`RAG` `Graph RAG` `BM25` `React.js` `Node.js` `PostgreSQL`
+`RAG`  `BM25` `React.js` `Node.js` `Pgvector`
 
 <br/>
 
@@ -97,7 +77,7 @@
 - Built a local multimodal nutrition coach combining BGE-M3, BM25, RRF, and Ollama (`minicpm-v`).
 - Grounded outputs in USDA, FDA, and WHO guidelines with deterministic fallback and CI checks.
 
-`Python` `Flask` `Hybrid RAG` `Ollama` `BM25` `RRF`
+`Python` `Flask` `Hybrid RAG` `Ollama`
 
 <br/>
 
@@ -131,7 +111,7 @@
 - Designed a responsive personal portfolio to showcase AI projects, skills, and contact links.
 - Built with modular React components, Bootstrap styling, and fast Vite production bundling.
 
-`React.js` `JavaScript` `Bootstrap` `Vite`
+`React.js` `JavaScript` `Bootstrap`
 
 <br/>
 
