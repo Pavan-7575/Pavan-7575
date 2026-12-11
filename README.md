@@ -70,18 +70,18 @@
 </td>
 <td width="50%" valign="top">
 
-#### 🥗 NutriVision AI
+#### 🥗 AI NourishBot
 
-**Multimodal Evidence-Aware Nutrition Coach**
+**Multi-Agent Food Analysis & Recipe Coach**
 
-- Built a local multimodal nutrition coach combining BGE-M3, BM25, RRF, and Ollama (`minicpm-v`).
-- Grounded outputs in USDA, FDA, and WHO guidelines with deterministic fallback and CI checks.
+- Built a multi-agent nutrition assistant with dual workflows for meal nutrient analysis and diet-filtered recipes.
+- Integrated Gemini Vision, Groq structured JSON outputs, Pydantic schemas, and a responsive Gradio UI.
 
-`Python` `Flask` `Hybrid RAG` `Ollama`
+`Python` `Gradio` `Multi-Agent AI` `Gemini Vision` `Groq`
 
 <br/>
 
-[![Source Code](https://img.shields.io/badge/Source_Code-cba6f7?style=for-the-badge&logo=github&logoColor=1e1e2e)](https://github.com/Pavan-7575?tab=repositories)
+[![Source Code](https://img.shields.io/badge/Source_Code-cba6f7?style=for-the-badge&logo=github&logoColor=1e1e2e)](https://github.com/Pavan-7575/NourishBot)
 
 </td>
 </tr>
